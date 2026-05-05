@@ -25,7 +25,7 @@ I work with insurance and financial professionals to build production tools that
 | :--- | :--- | :--- |
 | **TTF Fast Start Voice Coach** | AI voice agent for insurance agent onboarding via phone. Custom RAG pipeline over 11 source docs, exposed to the LLM via SignalWire SWAIG. | POC · Phase 2 in progress |
 | **IUL Pro Analyzer** | AI-powered MCP server with 25+ tools for Indexed Universal Life policy analysis, comparisons, and client consultation. | In development |
-| **ClearCount** | Financial clarity SaaS platform — dual-audience design for insurance agents and consumers. Local-first architecture. | In beta |
+| **ClearCount** | Local-first personal finance platform — no backend, no account, all data in browser localStorage. Four modules: household finance, insurance agent commission tracking (1099/advances/chargebacks), CPA portal with permissioned client imports, and consumer onboarding. ~280 TS/TSX files, ~38 test files. Solo build. | In beta |
 | **Horizon Capital Platform** | Solo three-in-one build (marketing site + admin CRM + agent portal) for Trusted Future / Horizon Capital, an Experior practice with 500+ agents. ~40k LOC, 23 Postgres migrations, 16 months. Live at [patriciageiger.com](https://www.patriciageiger.com). | Live · ongoing |
 
 ---
